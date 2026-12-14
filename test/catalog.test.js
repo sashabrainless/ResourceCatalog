@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { resources, filterResources } from '../src/catalog.js';
 
 test('empty query returns all resources', () => {
-  assert.equal(filterResources(resources, '').length, 4);
+  assert.equal(filterResources(resources, '').length, 99);
 });
 
 test('search ignores case and spaces', () => {
